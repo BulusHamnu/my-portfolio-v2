@@ -55,11 +55,25 @@ function ContactSection() {
   const submitForm = (e: React.SubmitEvent<HTMLFormElement>) => {
     setSubmiting(true);
 
-    fetch(env.FORM_SPREE_URL, {
+    const url = env.BACKEND_URL + "/api/contact";
+    const form = new FormData(e.target);
+    const data: {
+      name: string;
+      email: string;
+      subject: string;
+      message: string;
+    } = {
+      name: form.get("name") as string,
+      email: form.get("email") as string,
+      subject: form.get("subject") as string,
+      message: form.get("message") as string,
+    };
+
+    fetch(url, {
       method: "POST",
-      body: new FormData(e.target),
+      body: JSON.stringify(data),
       headers: {
-        Accept: "application/json",
+        "Content-Type": "application/json",
       },
     })
       .then(async (response) => {
@@ -75,12 +89,30 @@ function ContactSection() {
         } else {
           await response.json().then((data) => {
             setSubmiting(false);
+
+            toast.error(
+              "We couldn't send your message. Please try again in a moment.",
+              {
+                duration: 5000,
+                id: "contact-error",
+              },
+            );
+
             console.error("Error:", data);
           });
         }
       })
       .catch((error) => {
         setSubmiting(false);
+
+        toast.error(
+          "We couldn't send your message. Please try again in a moment.",
+          {
+            duration: 5000,
+            id: "contact-error",
+          },
+        );
+
         console.error("An error occured while sending form message:", error);
       });
   };

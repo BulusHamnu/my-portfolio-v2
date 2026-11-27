@@ -23,7 +23,10 @@ function ServicesSection() {
         className="flex flex-row flex-wrap gap-7 mt-6 justify-center md:justify-start"
       >
         {Services.map((service) => (
-          <motion.div className="flex-1 p-2 min-w-75 max-w-125 ">
+          <motion.div
+            className="flex-1 p-2 min-w-75 max-w-125 "
+            key={service.name}
+          >
             <div className="icons object-contain max-w-20 mx-auto">
               <img src={service.iconUrl} alt={service.name} />
             </div>
