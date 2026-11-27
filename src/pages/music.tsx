@@ -13,9 +13,10 @@ import {
   FaSpotify,
   FaSoundcloud,
 } from "react-icons/fa";
-import { FaMoneyBill } from "react-icons/fa";
+
 import { ArrowUpRight } from "lucide-react";
 import Seo from "../components/seo";
+import BuyMeACoffeeBtn from "../components/buyMeCoffeeBtn";
 
 /* Music Page */
 function PlatformLink({
@@ -176,13 +177,7 @@ function Music() {
         )}
       </main>
       <footer className="lg:mb-3 py-7 md:py-5 px-10 flex flex-col min-[600px]:flex-row min-[500px]:justify-between gap-10 items-center">
-        <a
-          href="#"
-          title="Help fund Yo Demy projects."
-          className="max-w-62.5 flex flex-row flex-nowrap gap-3 text-gray-900 p-3 w-full rounded bg-[#a0ecce] cursor-pointer"
-        >
-          Support Demy Thekidd <FaMoneyBill size={22} />
-        </a>
+        <BuyMeACoffeeBtn />
         <div className="flex flex-row justify-between min-w-50 max-w-50 items-center">
           <a
             href="https://open.spotify.com/artist/60gF69GCzSyh9VbOAk5iQ0?si=EUcs8jguSj6BpegGnUYICw"
