@@ -10,7 +10,7 @@ export const educations: Timeline[] = [
       "Completed a two-year diploma program in computer science with a focus on foundational computing concepts.",
   },
   {
-    date: "2026 - Present",
+    date: "2027 - Present",
     title: "Bachelor of Technology (B.Tech.) in Computer Science",
     organization: "Abubakar Tafawa Balewa University",
     description:
