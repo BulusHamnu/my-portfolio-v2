@@ -203,7 +203,7 @@ function Music() {
               size={24}
             />
           </a>
-          <a href="http://www.youtube.com/@bulus_hamnu" target="_blank">
+          <a href="http://www.youtube.com/@bulushamnu" target="_blank">
             <FaYoutube
               className="hover:text-amber-500 transition-colors duration-300 hover:scale-125"
               size={33}
