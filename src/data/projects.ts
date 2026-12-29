@@ -32,7 +32,7 @@ const projects: Project[] = [
       githubUrl: "https://github.com/BulusHamnu/true-love-backend-nodejs",
       liveUrls: {
         type: "docs",
-        docsUrl: "https://github.com/BulusHamnu/true-love-backend-nodejs",
+        docsUrl: "https://documenter.getpostman.com/view/44782397/2sBYAytUaP",
       },
     },
   },
