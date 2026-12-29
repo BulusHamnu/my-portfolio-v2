@@ -197,7 +197,7 @@ function Music() {
               size={28}
             />
           </a>
-          <a href="https://www.instagram.com/demy_thekidd" target="_blank">
+          <a href="https://www.instagram.com/hamnu.bulus/" target="_blank">
             <FaInstagram
               className="hover:text-amber-500 transition-colors duration-300 hover:scale-125"
               size={24}
