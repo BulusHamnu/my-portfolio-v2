@@ -71,8 +71,31 @@ const projects: Project[] = [
   //     },
   //   },
   // },
+{
+  id: 3,
+  title: "Mail Bridge",
+  description:
+    "A personal email gateway built with Node.js and TypeScript that connects custom-domain email addresses to a personal inbox. Features Resend webhook integration, automatic email forwarding with attachment support, idempotent processing, and a contact form system with email notifications. Uses Redis and BullMQ for background job processing.",
+  techStack: [
+    "Node.js",
+    "TypeScript",
+    "Express",
+    "Resend",
+    "MongoDB",
+    "Redis",
+    "BullMQ",
+    "Zod",
+  ],
+  links: {
+    githubUrl: "https://github.com/BulusHamnu/mail-bridge",
+    liveUrls: {
+      type: "demo",
+      demoUrl: "https://mail-bridge-ue01.onrender.com",
+    },
+  },
+},
   {
-    id: 3,
+    id: 4,
     title: "EE Portfolio Website",
     description:
       "A personal portfolio website for a consultant, featuring his consulting services, courses, Full Moon Program, Boodi.AI, and curated resources for personal growth. Includes responsive design, multiple color themes, scroll animations, and a contact form. Built with HTML5, CSS, and JavaScript.",
