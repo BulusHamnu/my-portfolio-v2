@@ -75,7 +75,7 @@ const projects: Project[] = [
   id: 3,
   title: "Mail Bridge",
   description:
-    "A personal email gateway built with Node.js and TypeScript that connects custom-domain email addresses to a personal inbox. Features Resend webhook integration, automatic email forwarding with attachment support, idempotent processing, and a contact form system with email notifications. Uses Redis and BullMQ for background job processing.",
+    "A personal email gateway built with Node.js, TypeScript, and Express to forward custom-domain emails to a personal inbox. Features Resend webhook integration, attachment forwarding, email verification, contact form handling, and background job processing with Redis and BullMQ.",
   techStack: [
     "Node.js",
     "TypeScript",
