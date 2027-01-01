@@ -40,7 +40,7 @@ const projects: Project[] = [
     id: 2,
     title: "Siwel Beats App",
     description:
-      "A web application for a music producer to upload, stream, and sell beats. Includes user authentication, audio streaming (preview vs full), cart and order system, and file storage handling. Built with Node.js/Express, MongoDB, Supabase, and BullMQ. Frontend in progress.",
+      "A web application for a music producer to upload, stream, and sell beats. Includes user authentication, audio streaming (preview vs full), cart and order system, and file storage handling. Built with Node.js/Express, MongoDB, Supabase, and BullMQ. Frontend built with React and TypeScript.",
     techStack: [
       "Node.js",
       "MongoDB",
@@ -57,57 +57,43 @@ const projects: Project[] = [
       },
     },
   },
-  // {
-  //   id: 3,
-  //   title: "Svg Projects Card",
-  //   description:
-  //     "An elegant API that queries GitHub repositories and generates beautiful SVG visualizations that you can embed anywhere - perfect for your README profiles.",
-  //   techStack: ["HTML", "CSS", "JavaScript", "Flask", "FlaskRestful"],
-  //   links: {
-  //     githubUrl: "https://github.com/BulusHamnu/readme-svg-projects-card",
-  //     liveUrls: {
-  //       type: "docs",
-  //       docsUrl: "https://github.com/BulusHamnu/readme-svg-projects-card",
-  //     },
-  //   },
-  // },
-{
-  id: 3,
-  title: "Mail Bridge",
-  description:
-    "A personal email gateway built with Node.js, TypeScript, and Express to forward custom-domain emails to a personal inbox. Features Resend webhook integration, attachment forwarding, email verification, contact form handling, and background job processing with Redis and BullMQ.",
-  techStack: [
-    "Node.js",
-    "TypeScript",
-    "Express",
-    "Resend",
-    "MongoDB",
-    "Redis",
-    "BullMQ",
-    "Zod",
-  ],
-  links: {
-    githubUrl: "https://github.com/BulusHamnu/mail-bridge",
-    liveUrls: {
-      type: "demo",
-      demoUrl: "https://mail-bridge-ue01.onrender.com",
-    },
-  },
-},
   {
-    id: 4,
-    title: "EE Portfolio Website",
+    id: 3,
+    title: "Mail Bridge",
     description:
-      "A personal portfolio website for a consultant, featuring his consulting services, courses, Full Moon Program, Boodi.AI, and curated resources for personal growth. Includes responsive design, multiple color themes, scroll animations, and a contact form. Built with HTML5, CSS, and JavaScript.",
-    techStack: ["ReactJS", "TailwindCSS", "TypeScript", "Framer Motion"],
+      "A personal email gateway built with Node.js, TypeScript, and Express to forward custom-domain emails to a personal inbox. Features Resend webhook integration, attachment forwarding, email verification, contact form handling, and background job processing with Redis and BullMQ.",
+    techStack: [
+      "Node.js",
+      "TypeScript",
+      "Express",
+      "Resend",
+      "MongoDB",
+      "Redis",
+      "BullMQ",
+      "Zod",
+    ],
     links: {
-      githubUrl: "https://github.com/BulusHamnu/exponential-enlightenment",
+      githubUrl: "https://github.com/BulusHamnu/mail-bridge",
       liveUrls: {
         type: "demo",
-        demoUrl: "https://exponentialenlightenment.vercel.app/",
+        demoUrl: "https://mail-bridge-ue01.onrender.com",
       },
     },
   },
+  // {
+  //   id: 4,
+  //   title: "EE Portfolio Website",
+  //   description:
+  //     "A personal portfolio website for a consultant, featuring his consulting services, courses, Full Moon Program, Boodi.AI, and curated resources for personal growth. Includes responsive design, multiple color themes, scroll animations, and a contact form. Built with HTML5, CSS, and JavaScript.",
+  //   techStack: ["ReactJS", "TailwindCSS", "TypeScript", "Framer Motion"],
+  //   links: {
+  //     githubUrl: "https://github.com/BulusHamnu/exponential-enlightenment",
+  //     liveUrls: {
+  //       type: "demo",
+  //       demoUrl: "https://exponentialenlightenment.vercel.app/",
+  //     },
+  //   },
+  // },
 ];
 
 export default projects;

@@ -3,7 +3,7 @@ import { type Timeline } from "../components/timelineCard";
 /* Education Data */
 export const educations: Timeline[] = [
   {
-    date: "2023 - 2025",
+    date: "2024 - 2025",
     title: "Diploma in Computer Science",
     organization: "Abubakar Tafawa Balewa University",
     description:
